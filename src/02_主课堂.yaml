@@ -6,11 +6,11 @@ $schema: Dialog
   人物列表:
       
     - 姓名: 琦琦 
+      方向: right
       地址: https://static.cleword.cn/uploads/bd22a41b/5eL8RwpVBOGtCQG8NQtbS.webp.png
       
             
     - 姓名: 小兰
-      方向: right
       地址: https://static.cleword.cn/uploads/bd22a41b/crVa6sR8ntzgSZ7j44l0-.webp.jpg
     
     
