@@ -55,32 +55,5 @@ $schema: Slideshow
           字宽: 7 # 范围1~7
           对齐: 居中 # 居左 居中 居右
     
-    - 故事:
-      - 布局:
-            可视宽度: 小
-      - 图片:
-          路径: https://static.cleword.cn/uploads/162cc699/RmX-MMP46gCvH_JyyH4PJ.webp.png
-          对齐: 居中
-          尺寸: 7
-    - 故事:    
-        - 图片:
-            路径: https://static.cleword.cn/uploads/42c8a3e7/wiEcXfXKfKgc4SeouTxAC.webp.jpg
-            尺寸: 7
-    - 故事:    
-        - 图片:
-            路径: https://static.cleword.cn/uploads/42c8a3e7/VogRdy7SCQ8FdaFjeVh8I.webp.jpg
-            尺寸: 7
-
-    - 故事:    
-        - 图片:
-            路径: https://static.cleword.cn/uploads/42c8a3e7/GMIph7TFM24JPBjIwYhA_.webp.jpg
-            尺寸: 7
-    - 故事:    
-        - 图片:
-            路径: https://static.cleword.cn/uploads/42c8a3e7/mZrgGaXizl-08N7INh7y6.webp.jpg
-    
-    - 故事:    
-        - 图片:
-            路径: https://static.cleword.cn/uploads/42c8a3e7/IuiueNANknwiBbrJ5oSoR.webp.jpg
-            尺寸: 7
+  
    
