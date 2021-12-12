@@ -61,7 +61,9 @@ $schema: Dialog
             - 标记: D
               内容: 自主学习类
           answer:
-            - A,C,D
+            - A
+            - C
+            - D
  
       - Survey:
           type: 单选
