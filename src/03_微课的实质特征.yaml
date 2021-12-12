@@ -60,10 +60,7 @@ $schema: Slideshow
             对齐: 居左 # 居左 居中 居右
         
         
-        - 图片:
-            路径: https://static.cleword.cn/uploads/5d4746d7/tWI08xFg61WwpQHkZOy04.png
-            尺寸: 5 # 范围1~7
-            对齐: 居中
+        
         
       - 故事:
         - 布局:
@@ -84,10 +81,7 @@ $schema: Slideshow
             对齐: 居左 # 居左 居中 居右
         
         
-        - 图片:
-            路径: https://static.cleword.cn/uploads/bd22a41b/VFW1vc4P89-kuay7-pzDs.webp.png
-            尺寸: 5 # 范围1~7
-            对齐: 居中
+        
 
 
       - 故事:
@@ -109,7 +103,4 @@ $schema: Slideshow
             对齐: 居左 # 居左 居中 居右
         
         
-        - 图片:
-            路径: https://static.cleword.cn/uploads/bd22a41b/VFW1vc4P89-kuay7-pzDs.webp.png
-            尺寸: 5 # 范围1~7
-            对齐: 居中
+        
