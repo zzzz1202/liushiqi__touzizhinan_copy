@@ -1,0 +1,102 @@
+$schema: Slideshow
+#走查lin
+#增加重难点知识卡间隔
+幻灯片:
+  标题: 课程结构概览
+  
+  背景颜色: 白
+ 
+  脚标: true
+
+
+  内容:
+    - 故事:
+      - 布局:
+            可视宽度: 小
+      - 文本:
+          内容: 关于微课的基础知识
+          尺寸: 7 # 范围1~7
+          字宽: 7 # 范围1~7
+          对齐: 居中 # 居左 居中 居右
+      
+
+      - 换行: 
+      - 换行:      
+      - 文本:
+          内容: 
+
+             |
+              1、微课的定义
+
+                - 十分钟内，有明确的教学目标，内容短小集中的课程
+
+
+              2、属性维度
+
+                - 免费曝光       
+
+                     - 免费曝光的六个常见入口
+
+                     - 线上门店的四个排序原则
+
+                     - 为顾客提供更好的服务
+
+                 - 付费曝光
+                     
+                     - 四种付费推广方式
+           
+           
+              3、门店推广的排序规则
+
+                 - 影响门店推广的两大因素
+
+                     - 配送范围内的店铺
+
+                     - 店铺综合价值
+
+                 - 影响店铺综合价值的因素
+
+                     - 用户偏好、出价、店铺质量分
+
+                 - 店铺质量分是影响门店曝光的关键
+
+              4、高效推广的技巧方法
+
+                 - 推广常见误区
+
+                 - 三大推广技巧
+                         
+
+          尺寸: 5 # 范围1~7
+          字宽: 7 # 范围1~7
+          对齐: 居中 # 居左 居中 居右
+    
+    - 故事:
+      - 布局:
+            可视宽度: 小
+      - 图片:
+          路径: https://static.cleword.cn/uploads/162cc699/RmX-MMP46gCvH_JyyH4PJ.webp.png
+          对齐: 居中
+          尺寸: 7
+    - 故事:    
+        - 图片:
+            路径: https://static.cleword.cn/uploads/42c8a3e7/wiEcXfXKfKgc4SeouTxAC.webp.jpg
+            尺寸: 7
+    - 故事:    
+        - 图片:
+            路径: https://static.cleword.cn/uploads/42c8a3e7/VogRdy7SCQ8FdaFjeVh8I.webp.jpg
+            尺寸: 7
+
+    - 故事:    
+        - 图片:
+            路径: https://static.cleword.cn/uploads/42c8a3e7/GMIph7TFM24JPBjIwYhA_.webp.jpg
+            尺寸: 7
+    - 故事:    
+        - 图片:
+            路径: https://static.cleword.cn/uploads/42c8a3e7/mZrgGaXizl-08N7INh7y6.webp.jpg
+    
+    - 故事:    
+        - 图片:
+            路径: https://static.cleword.cn/uploads/42c8a3e7/IuiueNANknwiBbrJ5oSoR.webp.jpg
+            尺寸: 7
+   
