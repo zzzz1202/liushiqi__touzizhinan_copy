@@ -59,7 +59,10 @@ $schema: Slideshow
           尺寸: 5 # 范围1~7
           字宽: 4 # 范围1~7
           对齐: 居左 # 居左 居中 居右
-          
+      - 图片:
+         路径: https://static.cleword.cn/uploads/bd22a41b/oXRr2a6MV9st9NM3kTRSm.webp.png
+         尺寸: 4 # 范围1~7
+         对齐: 居中    
      
 
     - 跳转: 02_主课堂
