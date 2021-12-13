@@ -1,7 +1,7 @@
 {
   "name": "微课基础知识",
   "description": "关于微课的基础知识介绍",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "main": "main",
   "input": "src",
   "output": "out",
@@ -12,5 +12,5 @@
     "name": "Surfer",
     "url": "https://surfer.cleword.cn/#/system"
   },
-  "cover": "https://static.cleword.cn/uploads/bd22a41b/kxEzAzd3ldhjHGVityoQH.webp.png"
+  "cover": "https://static.cleword.cn/uploads/bd22a41b/_rDG2iyGHDJPi4O0_fu9r.webp.png"
 }
