@@ -250,6 +250,17 @@ $schema: Dialog
     - 发言:
         谁: 小兰
         说:
+        - |
+           ### 拓展资料（视频）
+           ##### 本节课相关视频内容，点击👇文字链接即可观看。
+           [什么是微课](http://dasai.cnweike.cn/designvideo/96177.html)
+           ##### 优秀微课案例👇。
+           [从冰嬉图看古代冰上运动](https://www.bilibili.com/video/BV1mP4y1L7vj?spm_id_from=333.999.0.0)
+
+
+    - 发言:
+        谁: 小兰
+        说:
           - 下次我们将一起学习微课常见制作方式，敬请期待吧！
        
 
@@ -262,16 +273,6 @@ $schema: Dialog
         选项:
           - 再见~   
     
-    
-    - 发言:
-        谁: 小兰
-        说:
-        - |
-           ### 拓展资料（视频）
-           ##### 本节课相关视频内容，点击👇文字链接即可观看。
-           [什么是微课](http://dasai.cnweike.cn/designvideo/96177.html)
-           ##### 优秀微课案例👇。
-           [从冰嬉图看古代冰上运动](https://www.bilibili.com/video/BV1mP4y1L7vj?spm_id_from=333.999.0.0)
 
     - 撒花:
     - 调用: 06_结束页  
