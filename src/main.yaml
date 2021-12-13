@@ -12,7 +12,29 @@ $schema: Slideshow
           ## 欢迎来到
           ### 「 微课探索小课堂 」
           点击屏幕进入下一页
-  
+    
+    - 图文:
+          文本: |
+            ###微课是什么？
+      #待替换     
+          图片: https://static.cleword.cn/uploads/bd22a41b/E4yqrSbC5tme-XSLYx9Yl.webp.png
+    - 图文:
+          文本: |
+            ###我们为什么要学习制作微课？
+           
+          图片: 
+      #待替换
+    - 图文:
+          文本: |
+            ###本次探索将如何进行？
+      #待替换     
+          图片: https://static.cleword.cn/uploads/162cc699/vxbIlMcC63vyz4rAvFcd7.webp.png
+      
+      
+
+    - 文本: 
+            |
+            ##现在就开始了解吧~💃
         
     - 跳转: 01_课程背景
     
