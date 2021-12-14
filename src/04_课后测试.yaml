@@ -67,7 +67,7 @@ $schema: Dialog
  
       - Survey:
           type: 单选
-          title: 1.以下不属于关于微课特征的是？
+          title: 3.以下不属于关于微课特征的是？
          
           options:
             - 标记: A
